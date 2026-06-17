@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="regForm">
+
+        <input type="text" id="name" placeholder="Full Name">
+        <span id="nameError" class="error"></span>
+
+        <input type="text" id="email" placeholder="Email">
+        <span id="emailError" class="error"></span>
+
+        <input type="text" id="mobile" placeholder="Mobile Number">
+        <span id="mobileError" class="error"></span>
+
+        <input type="password" id="password" placeholder="Password">
+        <span id="passwordError" class="error"></span>
+
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <span id="confirmError" class="error"></span>
+
+        <p>Gender:</p>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <br><br>
+
+        <select id="country">
+            <option value="">Select Country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select>
+
+        <br><br>
+
+        <input type="checkbox" id="terms">
+        I Accept Terms & Conditions
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+        <p id="success"></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
